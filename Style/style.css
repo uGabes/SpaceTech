@@ -1,0 +1,21 @@
+.container{
+    border:1px solid red;
+}
+.container-fluid{
+    border:1px solid blue;
+}
+.container-sm{
+    border:1px solid green;
+}
+.container-md{
+    border:1px solid black;
+}
+.container-lg{
+    border:1px solid chocolate;
+}
+.row{
+    border:1px solid purple;
+}
+.row_center{
+    height: 100px;
+}
